@@ -1,0 +1,51 @@
+body {
+    font-family: 'poppins', sans-serif;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #0078d4;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #005a9e;
+}
+
+#options button {
+    display: block;
+    width: 60%;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#options button:hover {
+    background-color: #d1eaff;
+}
+
+.correct {
+    background-color: #a8e6cf !important;
+}
+
+.wrong {
+    background-color: #ff8b94 !important;
+}
